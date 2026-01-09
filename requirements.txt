@@ -1,0 +1,48 @@
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+websockets==12.0
+
+# Async Programming
+aiohttp==3.9.1
+asyncio==3.4.3
+
+# LLM Integration
+openai==1.10.0
+
+# Database
+sqlalchemy==2.0.25
+aiosqlite==0.19.0
+alembic==1.13.1
+
+# Pydantic & Validation
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Environment Management
+python-dotenv==1.0.0
+
+# Telephony (Retell AI alternative - using Twilio as example)
+twilio==8.11.1
+
+# Utilities
+python-multipart==0.0.6
+python-jose[cryptography]==3.3.0
+httpx==0.26.0
+
+# Logging & Monitoring
+loguru==0.7.2
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+
+# Speech Services (Local/Open Source)
+openai-whisper==20231117
+pyttsx3==2.90
+soundfile==0.12.1
+numpy>=1.26.0
+setuptools>=65.0.0
+pydub==0.25.1
+indic-transliteration==1.9.3
